@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fragment+Mono&weight=500&size=22&duration=2200&pause=1200&vCenter=true&width=520&height=40&lines=AI+Automation+Specialist;Full-Stack+Developer&color=0A0A0A" alt="AI Automation Specialist · Full-Stack Developer" />
 </picture>
 
-I build the systems behind the front desk. When a lead comes in at 11 p.m., the form or voice agent answers, a workflow books a real calendar slot, the CRM updates, and one follow-up goes out. Never two. Based in the Philippines (UTC+8) and open to **AI Automation Specialist** roles.
+I build the systems behind the front desk. When a lead comes in at 11 p.m., the form or voice agent answers, a workflow books a real calendar slot, the CRM updates, and one follow-up goes out. Never two. Based in the Philippines (UTC+8) and open to **AI Automation Specialist** and **Full-Stack Developer** roles.
 
 ## What I build
 
